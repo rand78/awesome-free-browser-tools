@@ -37,7 +37,7 @@
 
 ---
 
-## 🌐 Visit the Full Toolkit
+| PixelArtHive | Convert images to pixel art and upscale pixel-art sprites locally in the browser | [Open](https://pixelarthive.com/) |\n\n## 🌐 Visit the Full Toolkit
 
 👉 **[https://www.nuqrai.com](https://www.nuqrai.com)**
 
