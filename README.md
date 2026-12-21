@@ -34,6 +34,7 @@
 | UUID Generator | Generate random UUIDs v4 | [Open](https://www.nuqrai.com/tools/uuid-generator.html) |
 | Diff Checker | Compare two texts and find differences | [Open](https://www.nuqrai.com/tools/diff-checker.html) |
 | JWT Decoder | Decode and inspect JWT tokens | [Open](https://www.nuqrai.com/tools/jwt-decoder.html) |
+| ReMynd | Local photographic memory for your Mac and your AI agents. | [remyndai.com](https://remyndai.com) |
 
 ---
 
